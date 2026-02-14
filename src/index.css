@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;500;700;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Seasonal Theme Variables */
+
+[data-theme="spring"] {
+    --color-neon-green: #00BFFF;
+    --color-neon-blue: #00BFFF;
+    --color-neon-purple: #DA70D6;
+    --color-neon-orange: #FFA500;
+    --color-dark-bg: #0A2A0A;
+    --color-dark-panel: #1A4A1A;
+    --color-dark-hover: #2A5A2A;
+}
+
+[data-theme="summer"] {
+    --color-neon-green: #1E90FF;
+    --color-neon-blue: #1E90FF;
+    --color-neon-purple: #9370DB;
+    --color-neon-orange: #FF6347;
+    --color-dark-bg: #1A1A0A;
+    --color-dark-panel: #2A2A1A;
+    --color-dark-hover: #3A3A2A;
+}
+
+[data-theme="autumn"] {
+    --color-neon-green: #4169E1;
+    --color-neon-blue: #DC143C;
+    --color-neon-purple: #8A2BE2;
+    --color-neon-orange: #FF4500;
+    --color-dark-bg: #2A1A0A;
+    --color-dark-panel: #4A2A1A;
+    --color-dark-hover: #5A3A2A;
+}
+
+[data-theme="winter"] {
+    --color-neon-green: #00BFFF;
+    --color-neon-blue: #4682B4;
+    --color-neon-purple: #6A5ACD;
+    --color-neon-orange: #FF69B4;
+    --color-dark-bg: #0A1A2A;
+    --color-dark-panel: #1A2A3A;
+    --color-dark-hover: #2A3A4A;
+}
+
+:root {
+    color-scheme: dark;
+}
+
+body {
+    margin: 0;
+    background-color: #050505;
+    /* dark-bg */
+    color: #e0e0e0;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+
+/* Custom Scrollbar */
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #00BFFF;
+    /* neon-blue */
+}
+
+
+/* Utilities for Glassmorphism */
+
+.glass-panel {
+    background: rgba(16, 16, 16, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.neon-border {
+    box-shadow: 0 0 10px rgba(57, 255, 20, 0.2), inset 0 0 20px rgba(57, 255, 20, 0.05);
+    border: 1px solid rgba(57, 255, 20, 0.4);
+}
